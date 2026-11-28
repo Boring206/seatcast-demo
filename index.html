@@ -1,0 +1,767 @@
+<!doctype html><html lang="zh-Hant-TW"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>座位預報｜日月潭 → 臺中</title>
+<style>
+:root{--navy:#0b1f3a;--blue:#1f5fa8;--grey:#8a8f98;--bg:#f3f6fa}
+*{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:#16202c}
+header{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:22px 18px 16px}
+header h1{margin:0;font-size:28px;letter-spacing:2px}header p{margin:6px 0 0;opacity:.85;font-size:15px}
+.demo{display:inline-block;margin-top:10px;font-size:12px;background:rgba(255,255,255,.18);padding:3px 8px;border-radius:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 14px;background:#fff;border-bottom:1px solid #e3e8ef;position:sticky;top:0}
+.chip{border:1px solid #cfd8e3;background:#fff;border-radius:14px;padding:6px 10px;font-size:15px;white-space:nowrap;font-family:inherit}
+.chip small{display:block;font-size:11px;color:var(--grey)}.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}.chip.on small{color:#dbe7f6}
+.legend{display:flex;gap:12px;padding:10px 16px;font-size:12px;color:#44505e}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+ul.day{list-style:none;margin:0;padding:0 12px;display:none}ul.day.on{display:block}
+.dep{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;margin:8px 0;padding:12px 12px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.dep.is-extra{outline:2px solid #d9822b}.tm{font-size:24px;font-weight:700;width:68px}.mid{flex:1}
+.rt{font-weight:700}.org{font-size:12px;color:var(--grey)}.advice{font-size:13px;color:#b3261e;margin-top:3px}
+.extra{background:#d9822b;color:#fff;font-size:11px;padding:1px 6px;border-radius:8px;margin-left:4px}
+.pill{min-width:86px;text-align:center;border-radius:12px;padding:6px 8px;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c)}
+.pill b{display:block;font-size:20px}.pill span{font-size:12px}
+section{margin:14px 12px;background:#fff;border-radius:14px;padding:14px}section h2{margin:0 0 6px;font-size:16px}
+section p{margin:4px 0 10px;font-size:13px;color:#44505e;line-height:1.5}
+.cal{position:relative;height:30px;margin:6px 0;font-size:12px}.cal span{position:absolute;left:0;top:7px;width:56px;color:var(--grey)}
+.cal i{position:absolute;left:62px;height:8px;border-radius:4px}.cal i.p{top:4px;background:#9cbbe0}.cal i.o{top:15px;background:var(--blue)}
+.cal em{position:absolute;right:0;top:6px;font-style:normal;color:#44505e}
+.report{display:block;margin:14px 12px 28px;text-align:center;background:#06c755;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:14px}
+</style></head><body>
+<header><h1>座位預報</h1><p>日月潭 → 臺中｜下週每一班會不會客滿</p><span class="demo">示範：2025 年回測週，非即時預報</span></header>
+<nav class="chips"><button class="chip" data-day="2025-10-20">10/20<small>週一</small></button><button class="chip" data-day="2025-10-21">10/21<small>週二</small></button><button class="chip" data-day="2025-10-22">10/22<small>週三</small></button><button class="chip" data-day="2025-10-23">10/23<small>週四</small></button><button class="chip" data-day="2025-10-24">10/24<small>週五</small></button><button class="chip on" data-day="2025-10-25">10/25<small>週六</small></button><button class="chip" data-day="2025-10-26">10/26<small>週日</small></button></nav>
+<div class="legend"><span><i style="background:#2e7d4f"></i>客滿機率 &lt; 30%</span>
+<span><i style="background:#d9822b"></i>30%–37%</span><span><i style="background:#b3261e"></i>≥ 37%</span></div>
+<ul class="day" data-day="2025-10-20"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>5%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>12%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>17%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>7%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>36%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>51%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>12%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>28%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>29%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>27%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>25%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>46%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>21%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>11%</b><span>應該有座位</span></div>
+</li></ul><ul class="day" data-day="2025-10-21"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>9%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>7%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>9%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>13%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>33%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>13%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>19%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>15%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>14%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>21%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>17%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>12%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li></ul><ul class="day" data-day="2025-10-22"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>4%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>23%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>31%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>15%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>28%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>4%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>7%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>9%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>22%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>34%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>27%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li></ul><ul class="day" data-day="2025-10-23"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>7%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>4%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>32%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>52%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>22%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>29%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>9%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>26%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>24%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>28%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>0%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>27%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>34%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>24%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>22%</b><span>應該有座位</span></div>
+</li></ul><ul class="day" data-day="2025-10-24"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>9%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>14%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>27%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>25%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>22%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>12%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>32%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">12:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>51%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>14%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:00</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>18%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>18%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>46%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>46%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>38%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>44%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>47%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">17:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>15%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>10%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>11%</b><span>應該有座位</span></div>
+</li></ul><ul class="day on" data-day="2025-10-25"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>4%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>13%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>11%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>30%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>53%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>23%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:00</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>23%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>23%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>31%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>29%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議改搭 16:30 加開班</div></div>
+  <div class="pill" style="--c:#b3261e"><b>56%</b><span>客滿機率偏高</span></div>
+</li><li class="dep is-extra">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670A <span class="extra">加開</span></div><div class="org">日月潭 發車</div><div class="advice">加開班，預計有空位</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>加開</b><span>預計有空位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>3%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>37%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議改搭 17:30 加開班</div></div>
+  <div class="pill" style="--c:#b3261e"><b>55%</b><span>客滿機率偏高</span></div>
+</li><li class="dep is-extra">
+  <div class="tm">17:30</div>
+  <div class="mid"><div class="rt">6670A <span class="extra">加開</span></div><div class="org">日月潭 發車</div><div class="advice">加開班，預計有空位</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>加開</b><span>預計有空位</span></div>
+</li><li class="dep">
+  <div class="tm">17:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>21%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>17%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>6%</b><span>應該有座位</span></div>
+</li></ul><ul class="day" data-day="2025-10-26"><li class="dep">
+  <div class="tm">07:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">08:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>13%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">09:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:10</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>18%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">10:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>2%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:00</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>7%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">11:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>1%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>28%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">12:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>8%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">13:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div><div class="advice">建議提早出發或改搭其他班次</div></div>
+  <div class="pill" style="--c:#b3261e"><b>63%</b><span>客滿機率偏高</span></div>
+</li><li class="dep">
+  <div class="tm">13:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>16%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:00</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>23%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">14:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>23%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">15:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議改搭 15:30 加開班</div></div>
+  <div class="pill" style="--c:#b3261e"><b>48%</b><span>客滿機率偏高</span></div>
+</li><li class="dep is-extra">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670A <span class="extra">加開</span></div><div class="org">日月潭 發車</div><div class="advice">加開班，預計有空位</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>加開</b><span>預計有空位</span></div>
+</li><li class="dep">
+  <div class="tm">15:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>32%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">16:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>36%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>5%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">16:30</div>
+  <div class="mid"><div class="rt">6670F </div><div class="org">向山行政中心 發車</div></div>
+  <div class="pill" style="--c:#d9822b"><b>32%</b><span>可能客滿</span></div>
+</li><li class="dep">
+  <div class="tm">17:10</div>
+  <div class="mid"><div class="rt">6670A </div><div class="org">日月潭 發車</div><div class="advice">建議改搭 17:30 加開班</div></div>
+  <div class="pill" style="--c:#b3261e"><b>53%</b><span>客滿機率偏高</span></div>
+</li><li class="dep is-extra">
+  <div class="tm">17:30</div>
+  <div class="mid"><div class="rt">6670A <span class="extra">加開</span></div><div class="org">日月潭 發車</div><div class="advice">加開班，預計有空位</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>加開</b><span>預計有空位</span></div>
+</li><li class="dep">
+  <div class="tm">17:40</div>
+  <div class="mid"><div class="rt">6670B </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>16%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">18:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>17%</b><span>應該有座位</span></div>
+</li><li class="dep">
+  <div class="tm">19:25</div>
+  <div class="mid"><div class="rt">6670D </div><div class="org">日月潭 發車</div></div>
+  <div class="pill" style="--c:#2e7d4f"><b>15%</b><span>應該有座位</span></div>
+</li></ul>
+<section><h2>預報準不準？</h2><p>客滿機率是模型對「這個小時發車的班次中，最擠的一班車上達到 40 人以上（一般大型客車約 41 席，等於快坐滿）」的預測，用上一週的刷卡資料算出來。
+下面是 2025 下半年（模型沒看過的資料）回測：預報說幾成，實際就差不多有幾成的時段達到 40 人以上。</p><div class="cal"><span>0–10%</span><i style="width:1.0%" class="p"></i><i style="width:1.2%" class="o"></i><em>預報 2%｜實際 2%</em></div><div class="cal"><span>10–20%</span><i style="width:9.2%" class="p"></i><i style="width:8.8%" class="o"></i><em>預報 14%｜實際 14%</em></div><div class="cal"><span>20–30%</span><i style="width:15.4%" class="p"></i><i style="width:13.3%" class="o"></i><em>預報 24%｜實際 21%</em></div><div class="cal"><span>30–40%</span><i style="width:21.9%" class="p"></i><i style="width:19.8%" class="o"></i><em>預報 34%｜實際 31%</em></div><div class="cal"><span>40–50%</span><i style="width:28.4%" class="p"></i><i style="width:25.1%" class="o"></i><em>預報 45%｜實際 40%</em></div><div class="cal"><span>50–60%</span><i style="width:34.0%" class="p"></i><i style="width:33.0%" class="o"></i><em>預報 54%｜實際 52%</em></div></section>
+<a class="report" href="#">沒擠上車？用 LINE 回報給我們</a>
+<script>
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+  document.querySelectorAll('.chip,.day').forEach(x=>x.classList.toggle('on',x.dataset.day===c.dataset.day));});
+</script></body></html>

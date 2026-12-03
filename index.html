@@ -22,7 +22,7 @@ section h2.big{font-size:19px;margin:8px 0 6px}section b{color:#0b3a73}
 .bubble.ai{background:#fff;margin-right:20px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
 .bubble.ai p{margin:0 0 6px}.bubble.ai ul{margin:0 0 6px;padding-left:20px}
 .bubble.bad{background:#fbe0de}.bubble.bad s{color:#9b1c14}
-details{margin-top:6px;font-size:13px;color:#44505e}summary{color:var(--blue);cursor:pointer}
+details{margin-top:6px;font-size:13px;color:#44505e}summary{color:var(--blue);cursor:pointer;padding:10px 0}
 .trace{padding-left:18px;margin:6px 0 0}.trace li{margin:4px 0}.trace code{display:block;font-size:11px;color:var(--grey);word-break:break-all}
 .next{display:block;width:calc(100% - 24px);margin:10px 12px 4px;padding:13px;border:0;border-radius:14px;background:var(--navy);color:#fff;font-size:16px;font-weight:700;font-family:inherit}
 .next:disabled{background:#cfd8e3;color:#44505e}
@@ -42,11 +42,11 @@ pre.notice{white-space:pre-wrap;font-size:12px;line-height:1.5;background:#f3f6f
 *{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:#16202c}
 header{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:22px 18px 16px}
 header h1{margin:0;font-size:28px;letter-spacing:2px}header p{margin:6px 0 0;opacity:.85;font-size:15px}
-.demo{display:inline-block;margin-top:10px;font-size:12px;background:rgba(255,255,255,.18);padding:3px 8px;border-radius:10px}
+.demo{display:inline-block;margin-top:10px;font-size:13px;background:rgba(255,255,255,.18);padding:3px 8px;border-radius:10px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 14px;background:#fff;border-bottom:1px solid #e3e8ef;position:sticky;top:0}
 .chip{border:1px solid #cfd8e3;background:#fff;border-radius:14px;padding:6px 10px;font-size:15px;white-space:nowrap;font-family:inherit}
 .chip small{display:block;font-size:11px;color:var(--grey)}.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}.chip.on small{color:#dbe7f6}
-.legend{display:flex;gap:12px;padding:10px 16px;font-size:12px;color:#44505e}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+.legend{display:flex;gap:12px;padding:10px 16px;font-size:13px;color:#44505e}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
 ul.day{list-style:none;margin:0;padding:0 12px;display:none}ul.day.on{display:block}
 .dep{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;margin:8px 0;padding:12px 12px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
 .dep.is-extra{outline:2px solid #d9822b}.tm{font-size:24px;font-weight:700;width:68px}.mid{flex:1}
@@ -849,5 +849,6 @@ document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.tab,.pane').forEach(x=>x.classList.toggle('on',x.dataset.tab===b.dataset.tab));
   history.replaceState(null,'',b.dataset.tab==='dispatch'?'#ai':location.pathname);scrollTo(0,0);});
+const on=document.querySelector('.chip.on');if(on)on.parentElement.scrollLeft=on.offsetLeft-(on.parentElement.clientWidth-on.offsetWidth)/2;
 if(location.hash==='#ai')document.querySelector('.tab[data-tab=dispatch]')?.click();
 </script></body></html>

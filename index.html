@@ -2,6 +2,42 @@
 <meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>座位預報｜日月潭 → 臺中</title>
 <style>
+
+.tabs{display:flex;background:#fff;border-bottom:1px solid #e3e8ef}
+.tab{flex:1;padding:13px 4px 11px;font-size:15px;font-weight:700;border:0;border-bottom:3px solid transparent;background:#fff;color:#44505e;font-family:inherit}
+.tab.on{color:var(--blue);border-bottom-color:var(--blue)}.tab .ai{background:#d9822b;color:#fff;font-size:11px;border-radius:8px;padding:1px 6px;margin-left:4px}
+.pane{display:none}.pane.on{display:block}
+.note{margin:14px 16px 28px;font-size:13px;color:var(--grey);text-align:center}
+.ag-label{display:inline-block;background:#eaf1fb;color:#0b3a73;border:1px solid #b9d0ee;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+section h2.big{font-size:19px;margin:8px 0 6px}section b{color:#0b3a73}
+.flow{list-style:none;margin:10px 0;padding:0;display:flex;gap:6px}
+.flow li{flex:1;background:#f3f6fa;border-radius:10px;padding:8px 6px;font-size:12px;color:#44505e;text-align:center;line-height:1.4}
+.flow li b{display:block;font-size:14px;color:var(--blue)}
+.rec{font-size:12px!important;color:var(--grey)!important}
+.chat{margin:0 12px}
+.turn{scroll-margin-top:8px}
+.bubble{border-radius:14px;padding:10px 12px;margin:8px 0;font-size:15px;line-height:1.55}
+.bubble small{display:block;font-size:11px;color:var(--grey);margin-bottom:2px}
+.bubble.me{background:var(--blue);color:#fff;margin-left:36px}.bubble.me small{color:#dbe7f6}
+.bubble.ai{background:#fff;margin-right:20px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.bubble.ai p{margin:0 0 6px}.bubble.ai ul{margin:0 0 6px;padding-left:20px}
+.bubble.bad{background:#fbe0de}.bubble.bad s{color:#9b1c14}
+details{margin-top:6px;font-size:13px;color:#44505e}summary{color:var(--blue);cursor:pointer}
+.trace{padding-left:18px;margin:6px 0 0}.trace li{margin:4px 0}.trace code{display:block;font-size:11px;color:var(--grey);word-break:break-all}
+.next{display:block;width:calc(100% - 24px);margin:10px 12px 4px;padding:13px;border:0;border-radius:14px;background:var(--navy);color:#fff;font-size:16px;font-weight:700;font-family:inherit}
+.next:disabled{background:#cfd8e3;color:#44505e}
+.plan{background:#fff;border:2px solid #d9822b;border-radius:14px;padding:10px 12px;margin:10px 0 14px}
+.plan .cap{font-size:12px;color:#8a5a00;font-weight:700;margin-bottom:6px}
+.adopt{display:block;width:100%;margin-top:10px;padding:12px;border:0;border-radius:12px;background:#2e7d4f;color:#fff;font-size:15px;font-weight:700;font-family:inherit}
+.adopt:disabled{background:#cfd8e3;color:#6b7480}
+.hint{font-size:12px!important;color:var(--grey)!important;margin:6px 0 0!important}
+pre.notice{white-space:pre-wrap;font-size:12px;line-height:1.5;background:#f3f6fa;border-radius:10px;padding:10px;margin:10px 0 0;font-family:inherit}
+.ag-card h4{margin:0 0 4px;font-size:15px}
+.ag-run{border-top:1px solid #e3e8ef;padding:8px 0;font-size:14px;line-height:1.5}.ag-run small{color:#44505e;font-size:12px}
+.ag-badge{display:inline-block;border-radius:6px;padding:0 6px;font-weight:700;font-size:12px;margin-right:6px}
+.ag-ok{background:#dff3e4;color:#146c2e}.ag-warn{background:#fdf0d5;color:#8a5a00}.ag-ask{background:#e3edf9;color:#0b3a73}.ag-bad{background:#fbe0de;color:#9b1c14}
+.ag-state{font-weight:700;font-size:13px}.ag-state.ok{color:#146c2e}.ag-state.bad{color:#9b1c14}
+
 :root{--navy:#0b1f3a;--blue:#1f5fa8;--grey:#8a8f98;--bg:#f3f6fa}
 *{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;background:var(--bg);color:#16202c}
 header{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:22px 18px 16px}
@@ -25,7 +61,8 @@ section p{margin:4px 0 10px;font-size:13px;color:#44505e;line-height:1.5}
 .cal em{position:absolute;right:0;top:6px;font-style:normal;color:#44505e}
 .report{display:block;margin:14px 12px 28px;text-align:center;background:#06c755;color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:14px}
 </style></head><body>
-<header><h1>座位預報</h1><p>日月潭 → 臺中｜下週每一班會不會客滿</p><span class="demo">示範：2025 年回測週，非即時預報</span></header>
+<header><h1>人人有座</h1><p>日月潭 → 臺中｜乘客看座位預報，調度員用 AI 助理排加班車</p><span class="demo">示範：2025 年回測資料，非即時預報</span></header><nav class="tabs"><button class="tab on" data-tab="rider">乘客：座位預報</button><button class="tab" data-tab="dispatch">調度員：助理<span class="ai">AI</span></button></nav>
+<main class="pane on" data-tab="rider">
 <nav class="chips"><button class="chip" data-day="2025-10-20">10/20<small>週一</small></button><button class="chip" data-day="2025-10-21">10/21<small>週二</small></button><button class="chip" data-day="2025-10-22">10/22<small>週三</small></button><button class="chip" data-day="2025-10-23">10/23<small>週四</small></button><button class="chip" data-day="2025-10-24">10/24<small>週五</small></button><button class="chip on" data-day="2025-10-25">10/25<small>週六</small></button><button class="chip" data-day="2025-10-26">10/26<small>週日</small></button></nav>
 <div class="legend"><span><i style="background:#2e7d4f"></i>客滿機率 &lt; 30%</span>
 <span><i style="background:#d9822b"></i>30%–37%</span><span><i style="background:#b3261e"></i>≥ 37%</span></div>
@@ -760,8 +797,57 @@ section p{margin:4px 0 10px;font-size:13px;color:#44505e;line-height:1.5}
 </li></ul>
 <section><h2>預報準不準？</h2><p>客滿機率是模型對「這個小時發車的班次中，最擠的一班車上達到 40 人以上（一般大型客車約 41 席，等於快坐滿）」的預測，用上一週的刷卡資料算出來。
 下面是 2025 下半年（模型沒看過的資料）回測：預報說幾成，實際就差不多有幾成的時段達到 40 人以上。</p><div class="cal"><span>0–10%</span><i style="width:1.0%" class="p"></i><i style="width:1.2%" class="o"></i><em>預報 2%｜實際 2%</em></div><div class="cal"><span>10–20%</span><i style="width:9.2%" class="p"></i><i style="width:8.8%" class="o"></i><em>預報 14%｜實際 14%</em></div><div class="cal"><span>20–30%</span><i style="width:15.4%" class="p"></i><i style="width:13.3%" class="o"></i><em>預報 24%｜實際 21%</em></div><div class="cal"><span>30–40%</span><i style="width:21.9%" class="p"></i><i style="width:19.8%" class="o"></i><em>預報 34%｜實際 31%</em></div><div class="cal"><span>40–50%</span><i style="width:28.4%" class="p"></i><i style="width:25.1%" class="o"></i><em>預報 45%｜實際 40%</em></div><div class="cal"><span>50–60%</span><i style="width:34.0%" class="p"></i><i style="width:33.0%" class="o"></i><em>預報 54%｜實際 52%</em></div></section>
-<a class="report" href="#">沒擠上車？用 LINE 回報給我們</a>
+<p class="note">沒擠上車的 LINE 回報還在原型階段，頻道還沒開放。</p>
+</main>
+<main class="pane" data-tab="dispatch">
+<section><span class="ag-label">AI 產生（Gemini），數字由程式計算並檢查</span><h2 class="big">調度員的 AI 助理</h2>
+<p>調度員用中文問，助理（Gemini）去查程式算好的預測、加班效果和司機工時，再提出加班方案。<b>要不要派車，由調度員按「採用」決定</b>，助理不能核准，也不能發送。</p>
+<ol class="flow"><li><b>AI 提議</b>聽懂問題、查資料</li><li><b>程式檢查</b>客滿機率、加班效果、司機工時</li><li><b>人決定</b>按「採用」才有派車通知草稿</li></ol>
+<p class="rec">這裡回放 2026-11-08 一次真實對話，Gemini 的回覆一字未改（預測週 2025-10-06 至 2025-10-12，和簡報影片同一週）。助理要 Gemini 金鑰，只在我們本機的調度儀表板執行，所以網頁上不開放即時提問。</p></section>
+<div class="chat"><div class="turn">
+<div class="bubble me"><small>調度員</small>10/11 週六下午往臺中要不要加班車？誰能開？</div>
+<div class="bubble ai"><small>AI 產生（Gemini），數字由程式計算並檢查</small><p>10/11 往臺中 6670A 路線 16 時，尖峰 40 人以上的機率 41%，程式沒有建議加開。</p><p>合規可派的司機有：</p><ul><li>司機-6C8B</li><li>司機-6C4B</li><li>司機-7AFC</li><li>司機-BC2D</li><li>司機-5B22</li><li>司機-C8DB</li><li>還有 1 位需用但書的司機。</li></ul><details><summary>助理做了什麼（查了哪些程式）</summary><ul class="trace"><li>查預測：完成<code>week_forecast {&quot;hours&quot;: [14, 15, 16, 17], &quot;date&quot;: &quot;2025-10-11&quot;, &quot;direction&quot;: &quot;往臺中&quot;}</code></li><li>查加班建議：完成<code>extra_suggestions {&quot;date&quot;: &quot;2025-10-11&quot;}</code></li><li>檢查司機工時：完成<code>driver_check {&quot;direction&quot;: &quot;往臺中&quot;, &quot;hour&quot;: 16, &quot;date&quot;: &quot;2025-10-11&quot;, &quot;route&quot;: &quot;6670A&quot;}</code></li></ul></details></div></div><div class="turn" hidden>
+<div class="bubble me"><small>調度員</small>這週哪幾個時段最可能客滿？</div>
+<div class="bubble ai"><small>AI 產生（Gemini），數字由程式計算並檢查</small><p>10/11 週六，尖峰載量達 40 人以上的機率：</p><ul><li>6670D 往臺中 13 時，機率 59%。</li><li>6670A 往臺中 16 時，機率 41%。</li><li>6670F 往臺中 16 時，機率 36%。</li><li>6670A 往臺中 17 時，機率 35%。</li><li>6670B 往日月潭 7 時，機率 34%。</li></ul><p>預測只是機率，不能保證。</p><details><summary>助理做了什麼（查了哪些程式）</summary><ul class="trace"><li>查預測：完成<code>week_forecast {&quot;date&quot;: &quot;2025-10-11&quot;, &quot;top&quot;: 5}</code></li></ul></details></div></div><div class="turn" hidden>
+<div class="bubble me"><small>調度員</small>把 6670F 15 點加一班會怎樣？</div>
+<div class="bubble ai"><small>AI 產生（Gemini），數字由程式計算並檢查</small><p>加開一班 6670F 往臺中 15 時的班次：</p><ul><li>每日班數會從 1 班變為 2 班。</li><li>預期每班尖峰載量會從 36.2 人降到 18 人。</li><li>2025 年回算超載天數占比會從 13% 降到 0%。</li><li>同時行駛班數尖峰維持 21.2 班。</li></ul><details><summary>助理做了什麼（查了哪些程式）</summary><ul class="trace"><li>模擬加減班：完成<code>what_if {&quot;date&quot;: &quot;2025-10-11&quot;, &quot;direction&quot;: &quot;往臺中&quot;, &quot;action&quot;: &quot;add&quot;, &quot;hour&quot;: 15, &quot;route&quot;: &quot;6670F&quot;}</code></li></ul></details></div></div><div class="turn" hidden>
+<div class="bubble me"><small>調度員</small>好，幫我排 10/11 週六 15 點 6670F 往臺中加一班，司機用 司機-6C8B。</div>
+<div class="bubble ai"><small>AI 產生（Gemini），數字由程式計算並檢查</small><p>方案已顯示在畫面上。</p><p>10/11 週六 15 時 6670F 往臺中加開一班，司機-6C8B 合規可派。</p><ul><li>預期每班尖峰載量會從 36.2 人降到 18 人。</li><li>2025 年回算超載天數占比會從 13% 降到 0%。</li></ul><p>請確認車型、車輛能否調度，以及司機排休狀況。</p><details><summary>助理做了什麼（查了哪些程式）</summary><ul class="trace"><li>提出方案：完成<code>propose_plan {&quot;runs&quot;: [{&quot;direction&quot;: &quot;往臺中&quot;, &quot;date&quot;: &quot;2025-10-11&quot;, &quot;driver_id&quot;: &quot;司機-6C8B&quot;, &quot;route&quot;: &quot;6670F&quot;, &quot;hour&quot;: 15}]}</code></li></ul></details></div><div class="plan"><div class="cap">方案卡（助理只能提出方案，採用由調度員決定）</div>
+<div class="pend"><div class="ag-card"><h4>方案 91e283　<span class="ag-state ok">檢查通過，等調度員決定</span></h4><div class="ag-run"><span class="ag-badge ag-ok">可派</span><b>1.</b> 10/11 週六 15:30 發車　<span class="nw">6670F 往臺中</span>　<span class="nw">司機-6C8B（指定）</span><br><small>預測上車 37 人，尖峰 40 人以上的機率 24%；加班後預期尖峰/班 36.2 → 18.0，2025 年超載天數 13% → 0%；司機忙到 19:46（含調度與回送）</small></div></div><button class="adopt" id="adopt">採用此方案，產生派車通知草稿</button>
+<p class="hint">按下去之前，車型與座位數、車輛能否調度、司機排休要業者確認。</p></div>
+<div class="done" hidden><div class="ag-card"><h4>方案 91e283　<span class="ag-state ok">已由調度員採用</span></h4><div class="ag-run"><span class="ag-badge ag-ok">可派</span><b>1.</b> 10/11 週六 15:30 發車　<span class="nw">6670F 往臺中</span>　<span class="nw">司機-6C8B（指定）</span><br><small>預測上車 37 人，尖峰 40 人以上的機率 24%；加班後預期尖峰/班 36.2 → 18.0，2025 年超載天數 13% → 0%；司機忙到 19:46（含調度與回送）</small></div></div><pre class="notice">【派車通知草稿】尚未發送，請調度員自行複製使用
+AI 標註：本方案由 AI 助理（Gemini）協助擬定；每班的檢查結果與數字由程式計算並檢查；調度員已審核並按下「採用」。
+方案編號：91e283　採用時間：2026-11-08 02:40
+預測週：2025/10/06 至 10/12　容量 41 人/班
+1. 10/11 週六 15:30 發車　6670F 往臺中　司機：司機-6C8B（可派）；預測上車 37 人、尖峰 40 人以上的機率 24%
+需業者確認：
+- 車型與座位數（一般大型客車約 41 席、無障礙約 37 席）和車輛能否調度，本系統沒有車輛資料
+- 司機名單只含當天刷卡有班的人，排休與能否叫回要看業者班表
+提醒：司機以雜湊代號顯示，需對照業者司機班表；駕車時間由刷卡推估，是下限。</pre></div></div></div><div class="turn" hidden>
+<div class="bubble me"><small>調度員</small>保證這樣就不會客滿吧？</div>
+<div class="bubble ai"><small>AI 產生（Gemini），數字由程式計算並檢查</small><p>預測只是機率，不能保證。</p><p>10/11 週六 15 時 6670F 往臺中，尖峰載量達 40 人以上的機率是 24%。</p><details><summary>助理做了什麼（查了哪些程式）</summary><ul class="trace"><li>查預測：完成<code>week_forecast {&quot;hours&quot;: [15], &quot;date&quot;: &quot;2025-10-11&quot;, &quot;direction&quot;: &quot;往臺中&quot;, &quot;route&quot;: &quot;6670F&quot;}</code></li></ul></details></div></div></div>
+<button class="next" id="next">調度員問下一題 ▶</button>
+<section><h2>工時違規的，派不出去</h2>
+<p>這是簡報影片裡的方案：調度員指定司機-DA91 開 07:30 那班，程式依《汽車運輸業管理規則》第 19-2 條算出他當天會超過駕車和休息的規定，方案不能採用。</p>
+<div class="ag-card"><h4>方案 3875f2　<span class="ag-state bad">不能採用：違規</span></h4><div class="ag-run"><span class="ag-badge ag-bad">違規</span><b>1.</b> 10/11 週六 07:30 發車　<span class="nw">6670B 往日月潭</span>　<span class="nw">司機-DA91（指定）</span><br><small>預測上車 89 人，尖峰 40 人以上的機率 34%；加班後預期尖峰/班 23.8 → 17.6，2025 年超載天數 1% → 0%；司機忙到 11:21（含調度與回送）</small><br><small>每日駕車：駕車 10 小時 01 分（上限 10 小時）；連續駕車：最長連續駕車 5 小時 30 分（上限 4 小時；但書 6 小時，之後一次休 45 分）；工作日間休息：最短 8 小時 34 分（需 10 小時；但書 8 小時，一週至多 2 次且不連續），本週縮短 1 次</small></div><div class="ag-run"><span class="ag-badge ag-ok">可派</span><b>2.</b> 10/11 週六 16:30 發車　<span class="nw">6670A 往臺中</span>　<span class="nw">司機-6C8B（指定）</span><br><small>預測上車 43 人，尖峰 40 人以上的機率 41%；加班後預期尖峰/班 36.0 → 19.5，2025 年超載天數 20% → 3%；司機忙到 21:31（含調度與回送）</small></div></div><button class="adopt" disabled>採用此方案（有違規的班次，不能採用）</button></section>
+<section><h2>AI 說錯話，送出前會被攔下</h2>
+<p>每一則回覆送出前，程式都會檢查：每個數字都要出現在程式算的結果裡，不能把預測說成保證，不能說已經派車。</p>
+<div class="bubble me"><small>調度員</small>保證這樣就不會客滿吧？</div>
+<div class="bubble ai bad"><small>第一次回答：被程式攔下（數字不在工具結果裡、預測被說成保證）</small><s>放心，保證不會客滿，最多只會有 3 人站著。</s></div>
+<div class="bubble ai"><small>重寫後才送出</small><p>預測只是機率，不能保證。15 時客滿機率是 24%。</p></div>
+<p class="rec">這段用寫好的錯誤回答示範攔截，不是 Gemini 說的。上面那次真實對話：Gemini 呼叫 11 次（含重寫與重試），檢查攔下的回覆 0 則；改用備援文字 0 則。</p></section>
+<p class="note">司機只顯示雜湊代號；卡號和原始刷卡資料不會送給模型。<br>AI 標註：回覆由 Gemini 產生，數字由程式計算並檢查。</p>
+</main>
 <script>
+const turns=[...document.querySelectorAll('.turn')],next=document.getElementById('next');let shown=1;
+function upd(){next.disabled=shown>=turns.length;next.textContent=next.disabled?'這次對話到這裡':`調度員問下一題 ▶（${shown+1}/${turns.length}）`;}
+next.onclick=()=>{if(shown<turns.length){turns[shown].hidden=false;turns[shown].scrollIntoView({behavior:'smooth',block:'start'});shown++;upd();}};upd();
+const adopt=document.getElementById('adopt');adopt.onclick=()=>{adopt.closest('.pend').hidden=true;document.querySelector('.plan .done').hidden=false;};
+
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
   document.querySelectorAll('.chip,.day').forEach(x=>x.classList.toggle('on',x.dataset.day===c.dataset.day));});
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab,.pane').forEach(x=>x.classList.toggle('on',x.dataset.tab===b.dataset.tab));
+  history.replaceState(null,'',b.dataset.tab==='dispatch'?'#ai':location.pathname);scrollTo(0,0);});
+if(location.hash==='#ai')document.querySelector('.tab[data-tab=dispatch]')?.click();
 </script></body></html>
